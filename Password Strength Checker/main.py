@@ -1,5 +1,10 @@
 from model.model import predict   # import model
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 def main():
     password_to_test = input("Enter a password to check its strength: ")   # get password from terminal
     predicted_class = int(predict(password_to_test))   # evaluate password strength

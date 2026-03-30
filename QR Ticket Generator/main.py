@@ -6,6 +6,11 @@ from email.mime.application import MIMEApplication
 import smtplib
 import os
 from fpdf import FPDF
+
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
 # gmail auth
 gmail_user = 'Event.vitb@gmail.com'
 gmail_password = 'jydbwqtbfvwwrdpv'

@@ -3,6 +3,11 @@ from PIL import Image, ImageGrab
 import tkinter as tk
 from tkinter import filedialog, messagebox, Text, Scrollbar
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 def extract_text_from_image(img):  #Extracts Text from Image using Pytesseract
     try:
         text = pytesseract.image_to_string(img)

@@ -6,6 +6,11 @@ Prompts user for input currencies and amount, and displays the converted value.
 
 from converter import CurrencyConverter
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 def main():
     """
     Run the interactive currency converter CLI loop.
